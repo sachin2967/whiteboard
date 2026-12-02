@@ -64,4 +64,4 @@ This is a client-side drawing application. Board state is held in browser memory
 
 ## License
 
-No license is currently specified. All rights remain with the copyright holder unless a license is added.
+Released under the [MIT License](LICENSE).
